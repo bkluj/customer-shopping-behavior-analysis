@@ -293,16 +293,6 @@ sql/Customer.sql
 8. Open the Power BI dashboard/report file or check the PDF report.
 ![Power BI Dashboard](dashboard/customer_behaviour_dashboard.png)
 
-## Possible improvements
-
-Things that could be improved later:
-
-- add a Jupyter Notebook with the full cleaning process,
-- add a `.pbix` Power BI file,
-- add dashboard screenshots directly inside the README,
-- create more visualizations in Python,
-- build a small prediction model for customer spending or subscription status,
-
 ## Project status
 
 Finished basic version:
